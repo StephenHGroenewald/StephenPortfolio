@@ -28,7 +28,7 @@
     "@higgsfield/fnf": "workspace:*",
     "@higgsfield/fnf-react": "workspace:*",
     "@higgsfield/quanta": "workspace:*",
-    "@hono/node-server": "^2.0.8",
+    "@hono/node-server": "^2.1.11",
     "@hookform/resolvers": "^5.2.2",
     "@material-symbols/svg-400": "^0.45.5",
     "@radix-ui/react-accordion": "^1.2.12",
@@ -82,7 +82,7 @@
     "tw-animate-css": "^1.3.4",
     "vaul": "^1.1.2",
     "vite-tsconfig-paths": "^6.0.2",
-    "zod": "^4.0.0"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20260615.1",
@@ -101,7 +101,7 @@
     "prettier": "^3.7.3",
     "typescript": "^5.8.3",
     "typescript-eslint": "^8.56.1",
-    "vite": "^7.3.1",
+    "vite": "^7.3.8",
     "vite-plugin-svgr": "^5.2.0"
   }
 }
